@@ -1,5 +1,3 @@
 gradio
 pandas
-numpy
 matplotlib
-seaborn
